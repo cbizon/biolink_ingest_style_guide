@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Biolink Ingest Guide"
+  short_description: "Synthesize ingest practice into Biolink guidance"
+  default_prompt: "Use $build-biolink-ingest-guide to compare ingest code, RIGs, and Biolink Model and produce a style guide plus variation audit."
